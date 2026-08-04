@@ -25,6 +25,4 @@ Ce projet met en place une chaîne complète de maintenance prédictive :
 Stage Ingénieur Data / Maintenance Prédictive — ACTIA Engineering Services
 (Juin–Juillet 2026)
 
-## Auteur
 
-Hela Hamouda — Élève ingénieure en Génie Électrique, ENIT
